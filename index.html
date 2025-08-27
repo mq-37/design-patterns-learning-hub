@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Patterns Learning Hub - Creational & Behavioral Patterns</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-code"></i>
+                <span>Design Patterns Learning Hub</span>
+                <span class="version">v1.0</span>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#patterns" class="nav-link">Patterns</a>
+                <a href="#about" class="nav-link">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <div class="hero">
+                    <h1>Learn Design Patterns Interactively</h1>
+                    <p>Master creational and behavioral patterns with interactive examples</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>11</h3>
+                            <p>Total Patterns</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Interactive</p>
+                        </div>
+                        <div class="stat">
+                            <h3>∞</h3>
+                            <p>Practice</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="patterns-grid">
+                    <div class="pattern-card" data-pattern="singleton">
+                        <div class="pattern-icon creational">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h3>Singleton</h3>
+                        <p class="category">Creational</p>
+                        <p>Ensure a class has only one instance</p>
+                        <div class="difficulty beginner">Beginner</div>
+                    </div>
+
+                    <div class="pattern-card" data-pattern="factory">
+                        <div class="pattern-icon creational">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <h3>Factory Method</h3>
+                        <p class="category">Creational</p>
+                        <p>Create objects without specifying exact classes</p>
+                        <div class="difficulty beginner">Beginner</div>
+                    </div>
+
+                    <div class="pattern-card" data-pattern="builder">
+                        <div class="pattern-icon creational">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Builder</h3>
+                        <p class="category">Creational</p>
+                        <p>Construct complex objects step by step</p>
+                        <div class="difficulty intermediate">Intermediate</div>
+                    </div>
+
+                    <div class="pattern-card" data-pattern="abstract-factory">
+                        <div class="pattern-icon creational">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <h3>Abstract Factory</h3>
+                        <p class="category">Creational</p>
+                        <p>Create families of related objects</p>
+                        <div class="difficulty advanced">Advanced</div>
+                    </div>
+
+                    <div class="pattern-card" data-pattern="prototype">
+                        <div class="pattern-icon creational">
+                            <i class="fas fa-clone"></i>
+                        </div>
+                        <h3>Prototype</h3>
+                        <p class="category">Creational</p>
+                        <p>Create objects by cloning prototypes</p>
+                        <div class="difficulty intermediate">Intermediate</div>
+                    </div>
+
+                    <div class="pattern-card" data-pattern="observer">
+                        <div class="pattern-icon behavioral">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Observer</h3>
+                        <p class="category">Behavioral</p>
+                        <p>Notify multiple objects of state changes</p>
+                        <div class="difficulty intermediate">Intermediate</div>
+                    </div>
+
+                    <div class="pattern-card" data-pattern="strategy">
+                        <div class="pattern-icon behavioral">
+                            <i class="fas fa-chess"></i>
+                        </div>
+                        <h3>Strategy</h3>
+                        <p class="category">Behavioral</p>
+                        <p>Interchangeable family of algorithms</p>
+                        <div class="difficulty beginner">Beginner</div>
+                    </div>
+
+                    <div class="pattern-card" data-pattern="command">
+                        <div class="pattern-icon behavioral">
+                            <i class="fas fa-terminal"></i>
+                        </div>
+                        <h3>Command</h3>
+                        <p class="category">Behavioral</p>
+                        <p>Encapsulate requests as objects</p>
+                        <div class="difficulty intermediate">Intermediate</div>
+                    </div>
+
+                    <div class="pattern-card" data-pattern="state">
+                        <div class="pattern-icon behavioral">
+                            <i class="fas fa-exchange-alt"></i>
+                        </div>
+                        <h3>State</h3>
+                        <p class="category">Behavioral</p>
+                        <p>Change behavior based on internal state</p>
+                        <div class="difficulty intermediate">Intermediate</div>
+                    </div>
+
+                    <div class="pattern-card" data-pattern="template-method">
+                        <div class="pattern-icon behavioral">
+                            <i class="fas fa-sitemap"></i>
+                        </div>
+                        <h3>Template Method</h3>
+                        <p class="category">Behavioral</p>
+                        <p>Define algorithm skeleton in base class</p>
+                        <div class="difficulty beginner">Beginner</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pattern Detail Section -->
+        <section id="pattern-detail" class="section">
+            <div class="container">
+                <div class="pattern-header">
+                    <button class="back-btn">
+                        <i class="fas fa-arrow-left"></i> Back to Home
+                    </button>
+                    <div class="pattern-info">
+                        <h1 id="pattern-title">Pattern Name</h1>
+                        <div class="pattern-meta">
+                            <span class="pattern-category" id="pattern-category">Category</span>
+                            <span class="pattern-difficulty" id="pattern-difficulty">Difficulty</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" data-tab="overview">
+                        <i class="fas fa-info-circle"></i> Overview
+                    </button>
+                    <button class="tab" data-tab="code">
+                        <i class="fas fa-code"></i> Code
+                    </button>
+                    <button class="tab" data-tab="playground">
+                        <i class="fas fa-play"></i> Playground
+                    </button>
+                    <button class="tab" data-tab="exercise">
+                        <i class="fas fa-puzzle-piece"></i> Exercise
+                    </button>
+                </div>
+
+                <div class="tab-content">
+                    <!-- Overview Tab -->
+                    <div id="overview" class="tab-panel active">
+                        <div class="overview-grid">
+                            <div class="overview-card">
+                                <h3><i class="fas fa-bullseye"></i> Intent</h3>
+                                <p id="pattern-intent">Pattern intent will appear here...</p>
+                            </div>
+                            <div class="overview-card">
+                                <h3><i class="fas fa-exclamation-triangle"></i> Problem</h3>
+                                <p id="pattern-problem">Problem description will appear here...</p>
+                            </div>
+                            <div class="overview-card">
+                                <h3><i class="fas fa-lightbulb"></i> Solution</h3>
+                                <p id="pattern-solution">Solution approach will appear here...</p>
+                            </div>
+                            <div class="overview-card">
+                                <h3><i class="fas fa-users"></i> Real-World Uses</h3>
+                                <ul id="pattern-uses">
+                                    <li>Use cases will appear here...</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Code Tab -->
+                    <div id="code" class="tab-panel">
+                        <div class="code-section">
+                            <div class="code-header">
+                                <h3>Implementation</h3>
+                                <button class="copy-btn" id="copy-code">
+                                    <i class="fas fa-copy"></i> Copy Code
+                                </button>
+                            </div>
+                            <pre><code id="pattern-code" class="language-javascript">
+// Code will appear here
+                            </code></pre>
+                        </div>
+                        
+                        <div class="example-section">
+                            <h3>Real Example</h3>
+                            <pre><code id="pattern-example" class="language-javascript">
+// Example will appear here
+                            </code></pre>
+                        </div>
+                    </div>
+
+                    <!-- Playground Tab -->
+                    <div id="playground" class="tab-panel">
+                        <div class="playground">
+                            <div class="editor-section">
+                                <div class="editor-header">
+                                    <h3>Try It Out</h3>
+                                    <div class="editor-actions">
+                                        <button id="run-code" class="btn primary">
+                                            <i class="fas fa-play"></i> Run
+                                        </button>
+                                        <button id="reset-code" class="btn secondary">
+                                            <i class="fas fa-undo"></i> Reset
+                                        </button>
+                                    </div>
+                                </div>
+                                <textarea id="code-editor" placeholder="// Write your code here...">
+// Try implementing the pattern yourself!
+console.log('Hello, Design Patterns!');
+                                </textarea>
+                            </div>
+                            
+                            <div class="output-section">
+                                <div class="output-header">
+                                    <h3>Output</h3>
+                                    <button id="clear-output" class="btn secondary">
+                                        <i class="fas fa-trash"></i> Clear
+                                    </button>
+                                </div>
+                                <div id="output-console">
+                                    <div class="console-line info">Ready to run your code...</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exercise Tab -->
+                    <div id="exercise" class="tab-panel">
+                        <div class="exercise">
+                            <div class="exercise-header">
+                                <h3 id="exercise-title">Exercise Title</h3>
+                                <p id="exercise-description">Exercise description will appear here...</p>
+                            </div>
+                            
+                            <div class="exercise-content">
+                                <div class="exercise-requirements">
+                                    <h4>Requirements:</h4>
+                                    <ul id="exercise-requirements">
+                                        <!-- Requirements will be populated -->
+                                    </ul>
+                                </div>
+                                
+                                <div class="exercise-actions">
+                                    <button id="show-hint" class="btn secondary">
+                                        <i class="fas fa-lightbulb"></i> Hint
+                                    </button>
+                                    <button id="show-solution" class="btn primary">
+                                        <i class="fas fa-key"></i> Show Solution
+                                    </button>
+                                </div>
+                                
+                                <div id="exercise-hint" class="exercise-hint" style="display: none;">
+                                    <h4>💡 Hint</h4>
+                                    <p id="hint-text">Hint will appear here...</p>
+                                </div>
+                                
+                                <div id="exercise-solution" class="exercise-solution" style="display: none;">
+                                    <h4>✅ Solution</h4>
+                                    <pre><code id="solution-code" class="language-javascript">
+// Solution will appear here
+                                    </code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="about">
+                    <h2>Phase 3 Complete: Creational + Behavioral Patterns</h2>
+                    <p>All <strong>5 creational and 6 behavioral design patterns</strong> are now implemented with interactive examples, real-world use cases, and hands-on exercises. Master the fundamentals of object creation and behavior design.</p>
+                    
+                    <div class="roadmap">
+                        <h3>Development Roadmap</h3>
+                        <div class="phase active">
+                            <div class="phase-number">1</div>
+                            <div class="phase-info">
+                                <h4>MVP Phase ✅</h4>
+                                <p>3 core patterns: Singleton, Observer, Factory Method</p>
+                            </div>
+                        </div>
+                        <div class="phase active">
+                            <div class="phase-number">2</div>
+                            <div class="phase-info">
+                                <h4>Creational Patterns ✅</h4>
+                                <p>All 5 creational: Singleton, Factory Method, Builder, Abstract Factory, Prototype</p>
+                            </div>
+                        </div>
+                        <div class="phase active">
+                            <div class="phase-number">3</div>
+                            <div class="phase-info">
+                                <h4>Behavioral Patterns ✅</h4>
+                                <p>6 behavioral: Observer, Strategy, Command, State, Template Method</p>
+                            </div>
+                        </div>
+                        <div class="phase">
+                            <div class="phase-number">4</div>
+                            <div class="phase-info">
+                                <h4>Structural Patterns</h4>
+                                <p>Add 5 essential structural patterns</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Design Patterns Learning Hub</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    
+    <!-- Load individual pattern files -->
+    <script src="patterns/singleton.js"></script>
+    <script src="patterns/observer.js"></script>
+    <script src="patterns/factory.js"></script>
+    <script src="patterns/builder.js"></script>
+    <script src="patterns/abstract-factory.js"></script>
+    <script src="patterns/prototype.js"></script>
+    <script src="patterns/strategy.js"></script>
+    <script src="patterns/command.js"></script>
+    <script src="patterns/state.js"></script>
+    <script src="patterns/template-method.js"></script>
+    
+    <!-- Load main data file and application -->
+    <script src="patterns-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
